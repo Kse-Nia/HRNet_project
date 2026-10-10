@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Link } from 'react-router'
 import Home from './pages/Home' // Home page
 import EmployeeList from './pages/EmployeesList'
 
