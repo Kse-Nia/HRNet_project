@@ -1,0 +1,72 @@
+.hrnet-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hrnet-modal {
+  width: 100%;
+  max-width: 32rem;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  outline: none;
+  animation: modal-fade-in 180ms ease-out;
+}
+
+.hrnet-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.hrnet-modal__title {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  color: #111827;
+}
+
+.hrnet-modal__close {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: #374151;
+}
+
+.hrnet-modal__close:hover {
+  color: #111827;
+}
+
+.hrnet-modal__close:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.hrnet-modal__content {
+  padding: 1.25rem;
+  color: #1f2937;
+}
+
+@keyframes modal-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
