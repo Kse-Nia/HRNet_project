@@ -9,6 +9,7 @@
   background: rgba(0, 0, 0, 0.55);
 }
 
+/* Modal */
 .hrnet-modal {
   width: 100%;
   max-width: 32rem;
@@ -35,6 +36,7 @@
   color: #111827;
 }
 
+/* Close  */
 .hrnet-modal__close {
   border: none;
   background: transparent;
@@ -59,10 +61,11 @@
   color: #1f2937;
 }
 
+/* Animation fade */
 @keyframes modal-fade-in {
   from {
     opacity: 0;
-    transform: translateY(8px) scale(0.98);
+    transform: translateY(10px) scale(0.98);
   }
 
   to {
