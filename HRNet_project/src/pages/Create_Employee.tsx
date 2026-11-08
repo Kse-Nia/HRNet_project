@@ -1,7 +1,7 @@
 export default function Create_Employee() {
   return (
     <div>
-      <p>Create form</p>
+      <h2>Create form</h2>
     </div>
   )
 }
