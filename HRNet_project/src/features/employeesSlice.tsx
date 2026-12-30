@@ -1,32 +1,21 @@
-import { createSlice, nanoid } from '@reduxjs/toolkit' // Slice and unique ID
+//import { createSlice, nanoid } from '@reduxjs/toolkit' // Slice and unique ID
+import { createSlice } from '@reduxjs/toolkit'
+import type { PayloadAction } from '@reduxjs/toolkit'
 
+interface initialState {
+  list: boolean
+}
 // Initial state empty array
 const initialState = {
   list: [],
 }
 
-/* const employeesSlice = createSlice({
+const employeesSlice = createSlice({
   name: 'employees',
   initialState,
   reducers: {
     addEmployee: (state, action) => {
       state.list.push(action.payload)
-    },
-  },
-}) */
-
-const employeesSlice = createSlice({
-  name: 'employees',
-  initialState,
-  reducers: {
-    addEmployee: {
-      // Add id before reducer get all employees
-      prepare(employee) {
-        return { payload: { ...employee, id: nanoid() } }
-      },
-      reducer(state, action) {
-        state.list.push(action.payload)
-      },
     },
   },
 })
